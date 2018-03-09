@@ -1,0 +1,36 @@
+# Welcome to the TraderPlan Wiki
+
+This is the community maintained wiki covering all end-user aspects of the next-generation automated trading bot, TraderPlan. The official website is at https://www.traderplan.io/.
+
+## Contribution Guidelines
+
+Users signed in with GitHub can edit and add pages using the [browser](https://help.github.com/articles/editing-wiki-pages-via-the-online-interface) or [locally](https://help.github.com/articles/adding-and-editing-wiki-pages-locally). Do not change the title of a page, as the link for it will change. In particular, if you change the title for this page, the link https://github.com/traderplan/wiki/wiki/, as well as the Wiki tab in the header of this repo, will just direct to a list of pages, rather than this page, so don't change the title of this page!
+
+## What Is TraderPlan?
+
+TraderPlan is an integration of Business Intelligence, Market Intelligence, and Technical Automation. Developed with ease of use, trading adaptability, and accessibility in mind, TraderPlan is a powerful extension to automate your trading plan.
+
+## TraderPlan Functions
+
+TraderPlan is a Discord Bot that connects to your exchange account, helps you automate your portfolio.
+* Multi-exchange support
+* Wallet and profit reports
+* 3 position planning based strategies
+* Free and paid subscriptions.
+
+## How it works
+
+As TraderPlan is a Discord based all the commands are entered through the chat in your personal automation channel on your chosen Discord server. Each command has a prefix [pre], to talk with the bot. By default this prefix is !, but this can be changed by the server admin to ensure the commands will not interfere with other bots running on the Discord server. All the buys, sell, strategy adjustments and balances can be viewed through Discord, which makes this easy to see what it happening in real-time. As Discord can be installed on mobile phones you do not need to be be by a computer to modify your strategies or check up on your current trades.  
+
+## Exchanges
+
+| Exchange      | URL                             |
+| ------------- | ------------------------------- |
+| Bittrex       | https://bittrex.com/            |
+| Cryptopia     | https://www.cryptopia.co.nz/    |
+| Poloniex      | https://poloniex.com/           |
+| HitBTC        | https://hitbtc.com/             |
+| Kraken        | https://www.kraken.com/         |
+| Binance       | https://www.binance.com         |
+| BTCMarkets    | https://www.btcmarkets.net/     |
+| Bitfinex      | https://www.bitfinex.com/       |
