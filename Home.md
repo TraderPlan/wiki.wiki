@@ -41,14 +41,14 @@ As TraderPlan is a Discord based all the commands are entered through the chat i
 
 ## Getting Started
 
-1. [[Get TraderPlan on your Discord Server|get-traderplan]]
-2. [[Add Credentials|add-credentials]]
-3. [[Setup Strategies|setup-strategies]]
-4. [[Help Commands|help-commands]]
-5. [[Account Management Commands|account-management-commands]]
-6. [[Exchange Commands|exchange-commands]]
-7. [[Portfolio Commands|portfolio-commands]]
-8. [[Command Index|command-index]]
+1. [[Get TraderPlan on your Discord Server]]
+2. [[Add Credentials]]
+3. [[Setup Strategies]]
+4. [[Help Commands]]
+5. [[Account Management Commands]]
+6. [[Exchange Commands]]
+7. [[Portfolio Commands]]
+8. [[Command Index]]
 
 ## Strategies
 
