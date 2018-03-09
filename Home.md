@@ -52,6 +52,6 @@ As TraderPlan is a Discord based all the commands are entered through the chat i
 
 ## Strategies
 
-[[Straddle]]
-[[Pivot]]
-[[Target]]
+* [[Straddle]]
+* [[Pivot]]
+* [[Target]]
