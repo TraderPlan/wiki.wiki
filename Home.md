@@ -18,7 +18,7 @@ TraderPlan is a Discord Bot that connects to your exchange account, helps you au
 * 3 position planning based strategies
 * Free and paid subscriptions.
 
-## How it works
+## How it Works
 
 As TraderPlan is a Discord based all the commands are entered through the chat in your personal automation channel on your chosen Discord server. Each command has a prefix [pre], to talk with the bot. By default this prefix is !, but this can be changed by the server admin to ensure the commands will not interfere with other bots running on the Discord server. All the buys, sell, strategy adjustments and balances can be viewed through Discord, which makes this easy to see what it happening in real-time. As Discord can be installed on mobile phones you do not need to be be by a computer to modify your strategies or check up on your current trades.  
 
@@ -34,3 +34,20 @@ As TraderPlan is a Discord based all the commands are entered through the chat i
 | Binance       | https://www.binance.com         |
 | BTCMarkets    | https://www.btcmarkets.net/     |
 | Bitfinex      | https://www.bitfinex.com/       |
+
+## Getting Started
+
+1. [[Get TraderPlan on your Discord Server|get-traderplan]]
+2. [[Add Credentials|add-credentials]]
+3. [[Setup Strategies|setup-strategies]]
+4. [[Help Commands|help-commands]]
+5. [[Account Management Commands|account-management-commands]]
+6. [[Exchange Commands|exchange-commands]]
+7. [[Portfolio Commands|portfolio-commands]]
+8. [[Command Index|command-index]]
+
+## Strategies
+
+[[Straddle]]
+[[Pivot]]
+[[Target]]
