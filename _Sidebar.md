@@ -1,6 +1,6 @@
 **Basics**
 - [[Home]]
-- [[Get TraderPlan on your Discord Server]]
+- [[Get TraderPlan|Get TraderPlan on your Discord Server]]
 - [[Setup Strategies]]
 - [[Help Commands]]
 
