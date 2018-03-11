@@ -4,11 +4,11 @@ This is the community maintained wiki covering all end-user aspects of the next-
 
 ![TraderPlan Logo](https://vignette.wikia.nocookie.net/traderplan/images/4/4a/Capture.jpg)
 
-
-
 ## Contribution Guidelines
 
 Users signed in with GitHub can edit and add pages using the [browser](https://help.github.com/articles/editing-wiki-pages-via-the-online-interface) or [locally](https://help.github.com/articles/adding-and-editing-wiki-pages-locally). Do not change the title of a page, as the link for it will change. In particular, if you change the title for this page, the link https://github.com/traderplan/wiki/wiki/, as well as the Wiki tab in the header of this repo, will just direct to a list of pages, rather than this page, so don't change the title of this page!
+
+If you need to upload images and other assets, you can upload them to the repository's [asset branch](https://github.com/TraderPlan/wiki/tree/assets) by clicking [upload files](https://github.com/TraderPlan/wiki/upload/assets). Alternatively, host them on an external site like [imgur](https://imgur.com/upload).
 
 ## What Is TraderPlan?
 
