@@ -8,6 +8,28 @@ This strategy also has a secondary purpose, which is to profit from short-term p
 
 ![Straddle Profile](https://raw.githubusercontent.com/TraderPlan/wiki/assets/Straddle-Profile-Template-1.1.jpg)
 
+## Definitions
+
+Here are the definitions for each field that is calculated by the strategy (when no scaling is applied):
+
+The `Base Allocation %` is your `base allocation` (converted into your counter value) as a percentage of your `Maximum Allocation`. If your `Maximum Allocation` is *1.00 BTC* and your `Base Allocation` is *20 ZEC* which is equivalent to *0.86 BTC*, then your `Base Allocation %` is equal to `0.86 / 1.00 * 100 = 86`.
+
+```
+basePercent = baseAllocationValue / maxAllocation * 100
+```
+
+The `Current Target` is the position of the market price relative to a given price range (`upperPrice` and `lowerPrice`). If no scaling is applied, then 50% means the price is at the midpoint of your range. The more aggressive your scale, then lower the percentage. The `Current Target` is used as the percentage that you want your `Base Allocation %` to become.
+
+```
+targetPercent = (upperPrice - currentPrice) / (upperPrice - lowerPrice)
+```
+
+When do you buy or sell? You buy when your `Base Allocation %` is less than your `Current Target Percent %` by more than your `Pivot Margin %`, assuming your `Pivot Mode` is set to `RANGE`. A similar logic applies when you sell.
+```
+isTimeToBuy = basePercent + rangePivotMargin < targetPercent
+isTimeToSell =  basePercent - rangePivotMargin > targetPercent
+```
+
 ## Settings
 
 **Base Allocation**
@@ -49,28 +71,6 @@ This feature is more profitable when you prefer to wait for the price to drop mu
 When no scale is used, you allocate 75% of your opportunity when the price is $14,500. When you're aggressively scaled, you allocate 75% of your opportunity when the price is $12,000. As you can see, the price needs to be much lower than if you were not scaled. If you know the price is going to drop to $12,000, then using an aggressive scale will be more profitable because you saved yourself from allocating at a higher price under no scaling.
 
 For a more detailed explanation of how scaling works, see [[Straddle Scaling]].
-
-## Definitions
-
-Here are the definitions for each field that is calculated by the strategy (when no scaling is applied):
-
-The `Base Allocation %` is your `base allocation` (converted into your counter value) as a percentage of your `Maximum Allocation`. If your `Maximum Allocation` is *1.00 BTC* and your `Base Allocation` is *20 ZEC* which is equivalent to *0.86 BTC*, then your `Base Allocation %` is equal to `0.86 / 1.00 * 100 = 86`.
-
-```
-basePercent = baseAllocationValue / maxAllocation * 100
-```
-
-The `Current Target` is the position of the market price relative to a given price range (`upperPrice` and `lowerPrice`). If no scaling is applied, then 50% means the price is at the midpoint of your range. The more aggressive your scale, then lower the percentage. The `Current Target` is used as the percentage that you want your `Base Allocation %` to become.
-
-```
-targetPercent = (upperPrice - currentPrice) / (upperPrice - lowerPrice)
-```
-
-When do you buy or sell? You buy when your `Base Allocation %` is less than your `Current Target Percent %` by more than your `Pivot Margin %`, assuming your `Pivot Mode` is set to `RANGE`. A similar logic applies when you sell.
-```
-isTimeToBuy = basePercent + rangePivotMargin < targetPercent
-isTimeToSell =  basePercent - rangePivotMargin > targetPercent
-```
 
 ## Example
 
