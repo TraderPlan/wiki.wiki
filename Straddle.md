@@ -48,6 +48,8 @@ This feature is more profitable when you prefer to wait for the price to drop mu
 
 When no scale is used, you allocate 75% of your opportunity when the price is $14,500. When you're aggressively scaled, you allocate 75% of your opportunity when the price is $12,000. As you can see, the price needs to be much lower than if you were not scaled. If you know the price is going to drop to $12,000, then using an aggressive scale will be more profitable because you saved yourself from allocating at a higher price under no scaling.
 
+For a more detailed explanation of how scaling works, see [[Straddle Scaling]].
+
 ### Calculated Fields
 
 Here are the definitions for each field that is calculated by the strategy (when no scaling is applied):
