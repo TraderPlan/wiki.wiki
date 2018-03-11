@@ -187,6 +187,18 @@ Maker mode will create a new lowest ask order, TAKER mode will fill the current 
 
 `Opening a BID limit order on NEO for 1.85185185 @ 0.00540000 NEO/BTC which is 0.01 BTC.`
 
+#### Price stays at 0.0054
+
+| Field         | Value         |
+|:------------- |:------------- |
+| Allocation | 2.4691358 NEO |
+| Lowest Ask | 0.0054 |
+| Current Profit | -11.11% |
+| Current Mode | NEUTRAL |
+| Position | 0.006075 |
+| Allocation Margin | 25.00,<30.00>,40.00 |
+| Allocation Multiplier | <3.00> |
+
 #### Price decreases to 0.00378
 
 | Field         | Value         |
@@ -227,6 +239,18 @@ Maker mode will create a new lowest ask order, TAKER mode will fill the current 
 
 `Opening a BID limit order on NEO for 29.62962960 @ 0.00200100 NEO/BTC which is 0.05928889 BTC.`
 
+#### Price stays at 0.002001
+
+| Field         | Value         |
+|:------------- |:------------- |
+| Allocation | 9.8765432 NEO |
+| Lowest Ask | 0.003078 |
+| Current Profit | -29.30% |
+| Current Mode | NEUTRAL |
+| Position | 0.00435375 |
+| Allocation Margin | 25.00,30.00,<40.00> |
+| Allocation Multiplier | <3.00> |
+
 #### Price decreases to 0.0014
 
 | Field         | Value         |
@@ -241,6 +265,18 @@ Maker mode will create a new lowest ask order, TAKER mode will fill the current 
 
 `Opening a BID limit order on NEO for 118.51851840 @ 0.00140000 NEO/BTC which is 0.16592593 BTC.`
 
+#### Price stays at 0.0014
+
+| Field         | Value         |
+|:------------- |:------------- |
+| Allocation | 158.0246912 NEO |
+| Lowest Ask | 0.0014 |
+| Current Profit | -17.52% |
+| Current Mode | NEUTRAL |
+| Position | 0.0016973 |
+| Allocation Margin | 25.00,30.00,<40.00> |
+| Allocation Multiplier | <3.00> |
+
 #### Price increases to 0.002381
 
 | Field         | Value         |
@@ -254,3 +290,15 @@ Maker mode will create a new lowest ask order, TAKER mode will fill the current 
 | Allocation Multiplier | <3.00> |
 
 `Opening a ASK limit order on NEO for 158.02469120 @ 0.00238100 NEO/BTC which is 0.37625679 BTC.`
+
+#### Price stays at 0.002381
+
+| Field         | Value         |
+|:------------- |:------------- |
+| Allocation | 0 NEO |
+| Lowest Ask | 0.002381 |
+| Current Profit | 0.00% |
+| Current Mode | ESTABLISH (BUY CHOKED) |
+| Position | 0.002381 |
+| Allocation Margin | <25.00>,30.00,40.00 |
+| Allocation Multiplier | <3.00> |
