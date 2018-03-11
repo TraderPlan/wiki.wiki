@@ -201,6 +201,7 @@ Maker mode will create a new lowest ask order, TAKER mode will fill the current 
 | Position | 0.006075 |
 | Allocation Margin | 25.00,<30.00>,40.00 |
 | Allocation Multiplier | <3.00> |
+| Maximum Buy Price | DISABLED |
 
 #### Price decreases to 0.00378
 
