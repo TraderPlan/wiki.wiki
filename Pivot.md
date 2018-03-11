@@ -1,5 +1,7 @@
 ## What is a Pivot Strategy?
 
+The pivot strategy allows you to profit from short-term price movements by buying your positions when the price of your base currency decreases to a desired level, and selling when your profit reaches your desired level.
+
 ## Settings
 
 #### 1 Allocation
