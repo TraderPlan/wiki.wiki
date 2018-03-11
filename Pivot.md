@@ -159,7 +159,11 @@ Maker mode will create a new lowest ask order, TAKER mode will fill the current 
 
 ## Example
 
+For this example, we will use NEO/BTC as the currency pair and use fictitious prices to explain how the pivot strategy operates.
+
 #### Starting point
+
+When we first add a pivot on a base currency we don't hold, the allocation is zero. When the allocation is zero, the *Current Mode* is *ESTABLISH*, which means the bot will buy your *Establishing Amount* of *0.005 BTC*.
 
 | Field         | Value         |
 |:------------- |:------------- |
@@ -175,7 +179,19 @@ Maker mode will create a new lowest ask order, TAKER mode will fill the current 
 
 `Opening a BID limit order on NEO for 0.61728395 @ 0.00810000 NEO/BTC which is 0.005 BTC.`
 
-#### Price decreases by 25% to 0.0054
+#### After Position is Established
+
+| Field         | Value         |
+|:------------- |:------------- |
+| Allocation | 0.61728395 NEO |
+| Lowest Ask | 0.0081 |
+| Current Profit | 0.00% |
+| Current Mode | NEUTRAL |
+| Position | 0.0081 |
+| Allocation Margin | <25.00>,30.00,40.00 |
+| Allocation Multiplier | <3.00> |
+
+#### Price decreases to 0.0054
 
 | Field         | Value         |
 |:------------- |:------------- |
@@ -233,6 +249,8 @@ Maker mode will create a new lowest ask order, TAKER mode will fill the current 
 
 #### Price decreases to 0.002001
 
+Let's assume you now decide to set your `Maximum Buy Price` to `0.0021429 BTC`, which means the bot will only buy if the price is below that value.
+
 | Field         | Value         |
 |:------------- |:------------- |
 | Allocation | 9.8765432 NEO |
@@ -289,6 +307,8 @@ Maker mode will create a new lowest ask order, TAKER mode will fill the current 
 
 #### Price increases to 0.002381
 
+The price increases to a level where you can take 40% profit. Although the price is still below where it started, you can sell at a profit because you've multiplied your position at the lower price levels.
+
 | Field         | Value         |
 |:------------- |:------------- |
 | Allocation | 158.0246912 NEO |
@@ -303,6 +323,8 @@ Maker mode will create a new lowest ask order, TAKER mode will fill the current 
 `Opening a ASK limit order on NEO for 158.02469120 @ 0.00238100 NEO/BTC which is 0.37625679 BTC.`
 
 #### Price stays at 0.002381
+
+After the bot has sold your entire position, you're now in *establishing* mode. However, because the price is above your `Maximum Buy Price`, the bot is prevented from buying until the price drops back below `0.0021429 BTC`.
 
 | Field         | Value         |
 |:------------- |:------------- |
