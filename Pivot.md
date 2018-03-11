@@ -50,9 +50,9 @@ The above entry will set the percent your position has to decrease before it wil
 
 The above entry will set the bot to buy after a 10% drop in value, followed by a 15% drop in value, and so on.
 
-*Example: 6 5,<10>,15,100*
+*Example: 6 5,10,15,<100>*
 
-This above entry will set the bot to buy after a 100% drop in value, which effectively means that the bot will stop buying new positions after a 15% drop in value.
+This above entry will set the bot to buy after a 100% drop in value, which effectively means that the bot will stop buying new positions.
 
 #### 7 Allocation Multiplier Schedule/Allocation Amount Schedule
 This sets the desired position multiplier or amount schedules.  This can be set to one value or multiple values by listing them X,X,X without any spaces in between.
