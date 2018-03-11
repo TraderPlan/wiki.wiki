@@ -208,6 +208,8 @@ When we first add a pivot on a base currency we don't hold, the allocation is ze
 
 #### Price stays at 0.0054
 
+After buying 3 times your allocation, your unrealized loss is 11%. This puts you above your 30% allocation margin, which means the bot will not be buying more until the price drops further.
+
 | Field         | Value         |
 |:------------- |:------------- |
 | Allocation | 2.4691358 NEO |
@@ -220,6 +222,8 @@ When we first add a pivot on a base currency we don't hold, the allocation is ze
 | Maximum Buy Price | DISABLED |
 
 #### Price decreases to 0.00378
+
+As the price drops below your 30% allocation margin, the bot buys 3 times your allocation.
 
 | Field         | Value         |
 |:------------- |:------------- |
@@ -236,6 +240,8 @@ When we first add a pivot on a base currency we don't hold, the allocation is ze
 
 #### Price stays at 0.00378
 
+The buy order results in moving your profit up to negative 29%, which is above your allocation margin of 40%. This is why the bot is in `NEUTRAL` mode and will not buy any more.
+
 | Field         | Value         |
 |:------------- |:------------- |
 | Allocation | 9.8765432 NEO |
@@ -249,7 +255,7 @@ When we first add a pivot on a base currency we don't hold, the allocation is ze
 
 #### Price decreases to 0.002001
 
-Let's assume you now decide to set your `Maximum Buy Price` to `0.0021429 BTC`, which means the bot will only buy if the price is below that value.
+Let's assume you now decide to set your `Maximum Buy Price` to `0.0021429 BTC`, which means the bot will only buy if the price is below that value. As the price of 0.002001 is below 0.0021429, the bot will buy 3 times your allocation.
 
 | Field         | Value         |
 |:------------- |:------------- |
@@ -266,6 +272,8 @@ Let's assume you now decide to set your `Maximum Buy Price` to `0.0021429 BTC`, 
 
 #### Price stays at 0.002001
 
+After buying 3 times your position, your profit is negative 29%, which puts you back into `NEUTRAL` mode.
+
 | Field         | Value         |
 |:------------- |:------------- |
 | Allocation | 9.8765432 NEO |
@@ -278,6 +286,8 @@ Let's assume you now decide to set your `Maximum Buy Price` to `0.0021429 BTC`, 
 | Maximum Buy Price | 0.0021429 BTC |
 
 #### Price decreases to 0.0014
+
+The price drops again, decreasing your profit to negative 46%, which is below your allocation margin of 40%. This triggers your bot into buying 3 times your position.
 
 | Field         | Value         |
 |:------------- |:------------- |
@@ -294,6 +304,8 @@ Let's assume you now decide to set your `Maximum Buy Price` to `0.0021429 BTC`, 
 
 #### Price stays at 0.0014
 
+This is what your position looks like after buying.
+
 | Field         | Value         |
 |:------------- |:------------- |
 | Allocation | 158.0246912 NEO |
@@ -307,7 +319,7 @@ Let's assume you now decide to set your `Maximum Buy Price` to `0.0021429 BTC`, 
 
 #### Price increases to 0.002381
 
-The price increases to a level where you can take 40% profit. Although the price is still below where it started, you can sell at a profit because you've multiplied your position at the lower price levels.
+In this step, the price increases to a level where you can take 40% profit. Although the price is still below where it started, you can sell at a profit because you've multiplied your position at the lower price levels.
 
 | Field         | Value         |
 |:------------- |:------------- |
