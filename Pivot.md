@@ -155,4 +155,112 @@ This toggles between Maker and Taker modes. For Distribution, Maker mode will pl
 
 *Example: 17*
 
-Maker mode will create a new lowest ask order, TAKER mode will fill the current highest bid order    
+Maker mode will create a new lowest ask order, TAKER mode will fill the current highest bid order.
+
+## Example
+
+#### Starting point
+
+| Field         | Value         |
+|:------------- |:------------- |
+| Allocation | 0 NEO |
+| Lowest Ask | 0.0081 |
+| Current Profit | 0.00% |
+| Current Mode | ESTABLISH |
+| Position | 0.0081 |
+| Allocation Margin | <25.00>,30.00,40.00 |
+| Allocation Multiplier | <3.00> |
+
+```
+Opening a BID limit order on NEO for 0.61728395 @ 0.00810000 NEO/BTC which is 0.005 BTC.
+```
+#### Price decreases by 25% to 0.0054
+
+| Field         | Value         |
+|:------------- |:------------- |
+| Allocation | 0.61728395 NEO |
+| Lowest Ask | 0.0054 |
+| Current Profit | -33.33% |
+| Current Mode | ALLOCATION |
+| Position | 0.0081 |
+| Allocation Margin | <25.00>,30.00,40.00 |
+| Allocation Multiplier | <3.00> |
+
+```
+Opening a BID limit order on NEO for 1.85185185 @ 0.00540000 NEO/BTC which is 0.01 BTC.
+```
+#### Price decreases to 0.00378
+
+| Field         | Value         |
+|:------------- |:------------- |
+| Allocation | 2.4691358 NEO |
+| Lowest Ask | 0.00378 |
+| Current Profit | -37.78% |
+| Current Mode | ALLOCATION |
+| Position | 0.006075 |
+| Allocation Margin | 25.00,<30.00>,40.00 |
+| Allocation Multiplier | <3.00> |
+
+```
+Opening a BID limit order on NEO for 7.40740740 @ 0.00378000 NEO/BTC which is 0.028 BTC
+```
+
+#### Price stays at 0.00378
+
+| Field         | Value         |
+|:------------- |:------------- |
+| Allocation | 9.8765432 NEO |
+| Lowest Ask | 0.003078 |
+| Current Profit | -29.30% |
+| Current Mode | NEUTRAL |
+| Position | 0.00435375 |
+| Allocation Margin | 25.00,30.00,<40.00> |
+| Allocation Multiplier | <3.00> |
+
+#### Price decreases to 0.002001
+
+| Field         | Value         |
+|:------------- |:------------- |
+| Allocation | 9.8765432 NEO |
+| Lowest Ask | 0.002001 |
+| Current Profit | -54.04% |
+| Current Mode | ALLOCATION |
+| Position | 0.00435375 |
+| Allocation Margin | 25.00,30.00,<40.00> |
+| Allocation Multiplier | <3.00> |
+
+```
+Opening a BID limit order on NEO for 29.62962960 @ 0.00200100 NEO/BTC which is 0.05928889 BTC.
+```
+
+#### Price decreases to 0.0014
+
+| Field         | Value         |
+|:------------- |:------------- |
+| Allocation | 39.5061728 NEO  |
+| Lowest Ask | 0.0014 |
+| Current Profit | -45.93% |
+| Current Mode | ALLOCATION |
+| Position | 0.00258919 |
+| Allocation Margin | 25.00,30.00,<40.00> |
+| Allocation Multiplier | <3.00> |
+
+```
+Opening a BID limit order on NEO for 118.51851840 @ 0.00140000 NEO/BTC which is 0.16592593 BTC.
+```
+
+#### Price increases to 0.002381
+
+| Field         | Value         |
+|:------------- |:------------- |
+| Allocation | 158.0246912 NEO |
+| Lowest Ask | 0.002381 |
+| Current Profit | 40.28% |
+| Current Mode | DISTRIBUTION |
+| Position | 0.0016973 |
+| Allocation Margin | 25.00,30.00,<40.00> |
+| Allocation Multiplier | <3.00> |
+
+```
+Opening a ASK limit order on NEO for 158.02469120 @ 0.00238100 NEO/BTC which is 0.37625679 BTC.
+```
