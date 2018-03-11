@@ -11,16 +11,16 @@
 
 **[[Strategies|Setup Strategies]]**
 * [[Straddle]]
-  * [[Settings|Straddle#settings]]
   * [[Definitions|Straddle#definitions]]
+  * [[Settings|Straddle#settings]]
   * [[Example|Straddle#example]]
 * [[Pivot]]
-  * [[Settings|Pivot#settings]]
   * [[Definitions|Pivot#definitions]]
+  * [[Settings|Pivot#settings]]
   * [[Example|Pivot#example]]
 * [[Target]]
-  * [[Settings|Target#settings]]
   * [[Definitions|Target#definitions]]
+  * [[Settings|Target#settings]]
   * [[Example|Target#example]]
 
 **Misc**
