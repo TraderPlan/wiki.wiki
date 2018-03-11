@@ -314,3 +314,7 @@ Maker mode will create a new lowest ask order, TAKER mode will fill the current 
 | Allocation Margin | <25.00>,30.00,40.00 |
 | Allocation Multiplier | <3.00> |
 | Maximum Buy Price | 0.0021429 BTC |
+
+## Further Information
+
+[In-depth Video Tutorial of the Pivot Strategy](https://www.youtube.com/watch?v=DTmu7qdGhl4&feature=youtu.be)
