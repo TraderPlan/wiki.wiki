@@ -2,7 +2,7 @@
 
 This is the community maintained wiki covering all end-user aspects of the next-generation automated trading bot, TraderPlan. The official website is at https://www.traderplan.io/.
 
-![TraderPlan Logo](https://vignette.wikia.nocookie.net/traderplan/images/4/4a/Capture.jpg)
+[![TraderPlan Logo](https://raw.githubusercontent.com/TraderPlan/wiki/assets/Text%20Logo%20Color%20Md.jpg)](https://www.traderplan.io/)
 
 ## Contribution Guidelines
 
