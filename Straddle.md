@@ -6,7 +6,7 @@ Let's use the market ZEC-BTC as an example. If the market price of ZEC-BTC incre
 
 This strategy also has a secondary purpose, which is to profit from short-term price fluctuations. Let's say you set a `Pivot Margin` of *10%*, If the price decreases to a level that results in a 10% difference between the `Base Allocation %` and the `Current Target %`, then you'll be in `Allocation Mode`, which means you will buy enough ZEC so that you go into `Neutral Mode`, where there is no longer a difference between the two percentages. Conversely, when the price increases so that your `Base Allocation %` is 10% higher than your `Current Target %`, you'll sell an amount ZEC so that you are back to neutral (or zero difference).
 
-![Straddle Profile](https://raw.githubusercontent.com/TraderPlan/wiki/assets/Straddle-Profile-Template-1.1.jpg)
+![Straddle Profile](https://raw.githubusercontent.com/TraderPlan/wiki/assets/Straddle-Profile.jpg)
 
 ## Definitions
 
