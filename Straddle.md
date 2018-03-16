@@ -98,7 +98,7 @@ This prevents the situation where a manual withdrawal from your base wallet will
 
 _Command Example: 1 2_
 
-_For a ZEC-BTC pair, the above entry will set 2 ZEC as the maximum amount TraderPlan will trade with from your exchange wallet. _ 
+_For a ZEC-BTC pair, the above entry will set 2 ZEC as the maximum amount TraderPlan will trade with from your exchange wallet._ 
 
 **2-Maximum Allocation**
 
