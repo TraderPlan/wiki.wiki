@@ -10,6 +10,8 @@ Users signed in with GitHub can edit and add pages using the [browser](https://h
 
 If you need to upload images and other assets, you can upload them to the repository's [asset branch](https://github.com/TraderPlan/wiki/tree/assets) by clicking [upload files](https://github.com/TraderPlan/wiki/upload/assets). Alternatively, host them on an external site like [imgur](https://imgur.com/upload).
 
+If you want to change how the sidebar is displayed on GitHub, edit the [_sidebar page](_sidebar).
+
 ## What Is TraderPlan?
 
 TraderPlan is an integration of Business Intelligence, Market Intelligence, and Technical Automation. Developed with ease of use, trading adaptability, and accessibility in mind, TraderPlan is a powerful extension to automate your trading plan.
