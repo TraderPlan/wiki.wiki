@@ -34,13 +34,9 @@ isTimeToSell =  basePercent - rangePivotMargin > targetPercent
 ## Create Straddle 
 Description: Using this command will create a new straddle.
 
-Commands/Shortcuts: 
-* [pre]addstraddle, 
-* [pre]as
-
 To create a straddle you use the following commands:
-*  [pre]addstraddle <Base> <Counter>
-*  [pre]as <Base> <Counter>
+*  [pre]addstraddle [Base] [Counter]
+*  [pre]as [Base] [Counter]
 
 _Example: [pre]as BTC USDT_
 
@@ -49,13 +45,9 @@ _The example shows a user creating a new BTC/USDT straddle. The new straddle str
 ## Remove Straddle 
 Description: This feature allows the user to remove an existing straddle. The command will remove the straddle entirely. Once removed, a straddle pair would have to be added again and reconfigured.
 
-Commands/Shortcuts: 
-* [pre]removestraddle,
-* [pre]rs
-
 To remove a straddle you use the following commands:
-*  [pre]removestraddle <Base> <Counter>
-*  [pre]rs <Base> <Counter>
+*  [pre]removestraddle [Base] [Counter]
+*  [pre]rs [Base] [Counter]
 
 _Example: [pre]rs BTC USDT_
 
@@ -64,13 +56,9 @@ _The example shows a user completely removing their BTC/USDT straddle. If the us
 ## Copy/Clone Straddle 
 Description: This feature allows for the user to import previous straddle settings into a new market/pair. The command creates a new straddle that has the exact settings of another straddle that the user chooses.
 
-Commands/Shortcuts: 
-* [pre]clonestraddle, 
-* [pre]cs
-
 To copy a straddle you use the following commands:
-*  [pre]clonestraddle <BaseOriginal> <CounterOriginal> <BaseClone> <CounterClone>
-*  [pre]cs <BaseOriginal> <CounterOriginal> <BaseClone> <CounterClone>
+*  [pre]clonestraddle [BaseOriginal] [CounterOriginal] [BaseClone] [CounterClone]
+*  [pre]cs [BaseOriginal] [CounterOriginal] [BaseClone] [CounterClone]
 
 _Example: [pre]cs BTC USDT DASH USDT_
 
@@ -78,10 +66,6 @@ _The example shows a user creating a new DASH/USDT straddle. The new straddle wi
 
 ## View Straddle Report 
 Description: Using this command will display all Straddle Pairs that you have added to your Straddle Editor
-
-Command/Shortcut:
-* [pre]straddlereport, 
-* [pre]sr
 
 To view your straddle/s you use the following commands:
 *  [pre]straddlereport
@@ -94,16 +78,10 @@ _The above entry will open a list of all saved pivots_
 ## Edit Straddle 
 Description:This feature allows the user to customize their straddle settings. This allows the user to take complete control of their straddle strategies on the fly.
 
-Commands/Shortcuts: 
-* [pre]se
-* [pre]es
-* [pre]ss
-* [pre]as (adds straddle, but brings up editor after adding).
-
 To edit your straddles you use the following commands:
-*  [pre]se
-*  [pre]es
-*  [pre]ss
+*  [pre]se [Base] [Counter]
+*  [pre]es [Base] [Counter]
+*  [pre]ss [Base] [Counter]
 
 _Example: [pre]es BTC/USDT_
 
@@ -142,6 +120,15 @@ _Command Example: 4 4_
 
 _The above entry will set the pivot margin to 4%_
 
+**5-Pivot Mode**
+Setting the pivot mode to "PRICE" and a pivot margin to 10% will look for a 10% movement in the actual price to initiate a buy or sell.
+
+Setting the pivot mode to "RANGE" and a pivot margin to 10% will look for a 10% movement of your *straddle range* (Upper-Lower) to initiate a buy or sell.
+
+_Example: 5 Range_
+
+_The above entry will set the pivot mode to Range._
+
 **Lower Target Price and Upper Target Price**
 
 This is used to calculate the `Current Target %`. The midpoint of your lower and upper price will result in a `Current Target %` of `50%` when no scaling is applied.
@@ -156,9 +143,7 @@ If the market price falls outside the price range adjusted by your margin, then 
 
 **Pivot Mode and Pivot Margin**
 
-Setting the pivot mode to "PRICE" and a pivot margin to 10% will look for a 10% movement in the actual price to initiate a buy or sell.
 
-Setting the pivot mode to "RANGE" and a pivot margin to 10% will look for a 10% movement of your *straddle range* (Upper-Lower) to initiate a buy or sell.
 
 **6-Scale Mode**
 
