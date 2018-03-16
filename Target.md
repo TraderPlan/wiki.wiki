@@ -170,4 +170,4 @@ This toggles the sell order type to MAKER/TAKER (MAKER will create a new lowest 
 
 Example: 15 MAKER
 
-The above entry sets the distribution Maker/Taker mode to Maker.
+The above entry sets the distribution Maker/Taker mode to Maker
