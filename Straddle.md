@@ -101,15 +101,35 @@ The example shows a user opening their BTC/USDT straddle for editing.
 
 ## Settings
 
-**Base Allocation**
+**1-Base Allocation**
 
 Assuming a ZEC-BTC pair, this is the amount of ZEC that the strategy will use for its calculations. The starting value is your base wallet balance, and you can override the value. Also, if there are deposits and withdrawals in your base wallet, they won't affect the *base allocation*. The *base allocation* will remain the same unless a buy or a sell is triggered by the straddle strategy.
 
-This prevents the situation where a manual withdrawal from your base wallet will immediately make your strategy go into allocation mode and start buying.   
+This prevents the situation where a manual withdrawal from your base wallet will immediately make your strategy go into allocation mode and start buying. 
 
-**Maximum Allocation**
+_Command Example: 1 2_
+
+_For a ZEC-BTC pair, the above entry will set 2 ZEC as the maximum amount TraderPlan will trade with from your exchange wallet. _ 
+
+**2-Maximum Allocation**
 
 Assuming a ZEC-BTC pair, then this is the amount of base (ZEC) measured in counter (BTC) that you will have allocated when the *Current Target %* is *100%*. You can set this to budget how much BTC you are willing to invest. The lower the market price, the more you will invest, up to your *Maximum Allocation*. 
+
+_Command Example: 2 0.5_
+
+_For a ZEC-BTC pair, the above entry will set 0.5 as the maximum counter allocation amount which TraderPlan will trade with from your portfolio._
+
+**3-Active** 
+This option toggles the straddle to active/inactive (Represented as True/False).
+
+_Command Example: 3 true_
+
+**4-Pivot Margin**
+This option establishes the % change needed in price relative to market price or straddle range (dependant upon Pivot Mode) to initiate a buy or sell.
+
+_Command Example: 4 4_
+
+_The above entry will set the pivot margin to 4%_
 
 **Lower Target Price and Upper Target Price**
 
@@ -129,7 +149,7 @@ Setting the pivot mode to "PRICE" and a pivot margin to 10% will look for a 10% 
 
 Setting the pivot mode to "RANGE" and a pivot margin to 10% will look for a 10% movement of your *straddle range* (Upper-Lower) to initiate a buy or sell.
 
-**Scale Mode**
+**6-Scale Mode**
 
 Scaling is set to NONE by default. You may want to increase your scaling if you prefer to allocate more at the lower price points. For example, if the `Current Target %` of `50%` is too high, then increasing your scaling will reduce your `Current Target %` to say `40%`.
 
