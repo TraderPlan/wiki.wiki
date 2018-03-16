@@ -125,9 +125,28 @@ Setting the pivot mode to "PRICE" and a pivot margin to 10% will look for a 10% 
 
 Setting the pivot mode to "RANGE" and a pivot margin to 10% will look for a 10% movement of your *straddle range* (Upper-Lower) to initiate a buy or sell.
 
-_Example: 5 Range_
+_Command Example: 5 Range_
 
 _The above entry will set the pivot mode to Range._
+
+**6-Scale Mode**
+
+Scaling is set to NONE by default. You may want to increase your scaling if you prefer to allocate more at the lower price points. For example, if the `Current Target %` of `50%` is too high, then increasing your scaling will reduce your `Current Target %` to say `40%`.
+
+With no scaling, you'll be increasing your allocation by the same amount for each dollar decrease in price. With scaling, you'll be increasing your allocation by a higher amount for each dollar decrease in price.
+
+This feature is more profitable when you prefer to wait for the price to drop much before doing most of your allocation. For example, let's assume you set your lower target price to $11,000 and upper target price to $25,000.
+
+When no scale is used, you allocate 75% of your opportunity when the price is $14,500. When you're aggressively scaled, you allocate 75% of your opportunity when the price is $12,000. As you can see, the price needs to be much lower than if you were not scaled. If you know the price is going to drop to $12,000, then using an aggressive scale will be more profitable because you saved yourself from allocating at a higher price under no scaling.
+
+For a more detailed explanation of how scaling works, see [[Straddle Scaling]].
+
+**7-Lowest Target Price**
+This is what you want your straddle to have as the lowest market price in your straddle range.
+
+_Command Example: 7 500_
+
+_For a USDT-BTC market, the above entry will set the lower price in your straddle range at 500 USDT._
 
 **Lower Target Price and Upper Target Price**
 
@@ -145,17 +164,6 @@ If the market price falls outside the price range adjusted by your margin, then 
 
 
 
-**6-Scale Mode**
-
-Scaling is set to NONE by default. You may want to increase your scaling if you prefer to allocate more at the lower price points. For example, if the `Current Target %` of `50%` is too high, then increasing your scaling will reduce your `Current Target %` to say `40%`.
-
-With no scaling, you'll be increasing your allocation by the same amount for each dollar decrease in price. With scaling, you'll be increasing your allocation by a higher amount for each dollar decrease in price.
-
-This feature is more profitable when you prefer to wait for the price to drop much before doing most of your allocation. For example, let's assume you set your lower target price to $11,000 and upper target price to $25,000.
-
-When no scale is used, you allocate 75% of your opportunity when the price is $14,500. When you're aggressively scaled, you allocate 75% of your opportunity when the price is $12,000. As you can see, the price needs to be much lower than if you were not scaled. If you know the price is going to drop to $12,000, then using an aggressive scale will be more profitable because you saved yourself from allocating at a higher price under no scaling.
-
-For a more detailed explanation of how scaling works, see [[Straddle Scaling]].
 
 ## Example
 
