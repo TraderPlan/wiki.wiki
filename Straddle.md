@@ -148,7 +148,7 @@ For a more detailed explanation of how scaling works, see [[Straddle Scaling]].
 
 This is used to calculate the `Current Target %`. The midpoint of your lower and upper price will result in a `Current Target %` of `50%` when no scaling is applied.
 
-If the market price falls outside your range, then the strategy will buy (or sell) 100% of your allocation unless you have choke turned on.
+If the market price is less than or equal to your *Lowest Target Price*, then the strategy will buy 100% of your allocation unless you have choke turned on.
 
 _Command Example: 7 500_
 
