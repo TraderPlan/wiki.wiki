@@ -1,4 +1,4 @@
-#  Target Strategy 
+#  Target Strategy
 The Target Strategy is a strategy whereby the TraderPlan automation will progressively buy below a set prise or sell coins above a set price. The user has the power to establish the number of coins desired to be held, the minimum distribution price and the maximum allocation price. 
  
 #  Target Setup 
