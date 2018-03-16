@@ -30,6 +30,75 @@ isTimeToBuy = basePercent + rangePivotMargin < targetPercent
 isTimeToSell =  basePercent - rangePivotMargin > targetPercent
 ```
 
+# Straddle setup 
+###  Create Straddle 
+Description: Using this command will create a new straddle.
+
+Commands/Shortcuts: [pre]addstraddle, [pre]as
+
+To create a straddle you use the following commands:
+ !addstraddle <Base> <Counter>
+ !as <Base> <Counter>
+
+Example: [pre]as BTC USDT
+
+The example shows a user creating a new BTC/USDT straddle. The new straddle strategy is created with a 50%/50% balance and is turned off by default.
+
+###Remove Straddle 
+Description: This feature allows the user to remove an existing straddle. The command will remove the straddle entirely. Once removed, a straddle pair would have to be added again and reconfigured.
+
+Commands/Shortcuts: [pre]removestraddle, [pre]rs
+
+To remove a straddle you use the following commands:
+ !removestraddle <Base> <Counter>
+ !rs <Base> <Counter>
+
+Example: [pre]rs BTC USDT
+
+The example shows a user completely removing their BTC/USDT straddle. If the user wanted to add it back, they would need to recreate it using [pre]addstraddle
+
+###Copy/Clone Straddle 
+Description: This feature allows for the user to import previous straddle settings into a new market/pair. The command creates a new straddle that has the exact settings of another straddle that the user chooses.
+
+Commands/Shortcuts: [pre]clonestraddle, [pre]cs
+
+To copy a straddle you use the following commands:
+ !clonestraddle <BaseOriginal> <CounterOriginal> <BaseClone> <CounterClone>
+ !cs <BaseOriginal> <CounterOriginal> <BaseClone> <CounterClone>
+
+Example: [pre]cs BTC USDT DASH USDT
+
+The example shows a user creating a new DASH/USDT straddle. The new straddle will use the settings from their pre-existing original BTC/USDT straddle.
+
+###View Straddle Report 
+Description: Using this command will display all Straddle Pairs that you have added to your Straddle Editor
+
+Command/Shortcut:
+[pre]straddlereport, [pre]sr
+
+To view your straddle/s you use the following commands:
+ !straddlereport
+ !sr
+
+Example: [pre]sr
+
+The above entry will open a list of all saved pivots
+
+###Edit Straddle 
+Description:This feature allows the user to customize their straddle settings. This allows the user to take complete control of their straddle strategies on the fly.
+
+Commands/Shortcuts: [pre]se, [pre]es, [pre]ss, [pre]as (adds straddle, but brings up editor after adding).
+
+To edit your straddles you use the following commands:
+ !se
+ !es
+ !ss
+
+Example: [pre]es BTC/USDT
+
+The example shows a user opening their BTC/USDT straddle for editing.
+
+
 ## Settings
 
 **Base Allocation**
