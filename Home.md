@@ -41,7 +41,7 @@ As TraderPlan is a Discord based all the commands are entered through the chat i
 
 ## Getting Started
 
-1. [[Get TraderPlan on your Discord Server]]
+1. [[Get TraderPlan on your Discord Server|Basics/Get TraderPlan on your Discord Server]]
 2. [[Add Credentials]]
 3. [[Setup Strategies]]
 4. [[Help Commands]]
