@@ -67,7 +67,7 @@ The example shows a user opening up the editor for their ETH/USDT target.
 Target Command Terms: (see next section for more details)
 
 #  Target Settings 
- ## 1 - Base Allocation 
+## 1 - Base Allocation 
 This option sets the base asset allocation you want for the target pair.
 
 Example: 1 2
