@@ -28,7 +28,7 @@ Self-taught in software engineering, he’s turned a hobby into an expertise. Ch
 
 # Casey Watkins
 
-To Be Completed.
+*The Great Beard will give his Bio when the sun sets on Valhalla.*
 
 # Patrick Tompkins
 
@@ -36,7 +36,7 @@ Patrick is the Marketing Manager for TraderPlan. Holding a degree in Business Ad
 
 Having been involved in cryptocurrency since 2014, only recently has Patrick turn his focus to the developmental side of the industry. He’s the man behind TraderPlan’s social media and official videos as well as most of the written content.
 
-Theodor Borgman (Oxxygen)
+# Theodor Borgman (Oxxygen)
 
 Theodor is a Development Operations team member. He brings 3 years of experience as an IT Administrator and 7 years as an IT Tech to the TraderPlan team. If a process can be automated, he can do it. His most recent project was automating business critical customs systems for a global freight forwarding company.
 
