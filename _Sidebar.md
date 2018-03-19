@@ -24,5 +24,6 @@
   * [[Example|Target#example]]
 
 **Misc**
+- [[About]]
 - [[Glossary]]
 - [[FAQ]]
