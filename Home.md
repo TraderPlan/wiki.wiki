@@ -16,6 +16,8 @@ If you want to change how the sidebar is displayed on GitHub, edit the [_sidebar
 
 TraderPlan is an integration of Business Intelligence, Market Intelligence, and Technical Automation. Developed with ease of use, trading adaptability, and accessibility in mind, TraderPlan is a powerful extension to automate your trading plan.
 
+The [[team]] behind TraderPlan are globally distributed, spanning the U.S., Sweden, Australia, and other countries.
+
 ## TraderPlan Functions
 
 TraderPlan is a Discord Bot that connects to your exchange account, helps you automate your portfolio.
