@@ -26,29 +26,29 @@ Entrepreneurship was never far from his mind as he continually seeks out opportu
 
 Self-taught in software engineering, he’s turned a hobby into an expertise. Chris’ collective experiences, and his drive to push himself and those around him forward, makes him an irreplaceable part of the team.
 
-# Casey Watkins
+# Casey Watkins (CaseyWatkins)
 
 *The Great Beard will give his Bio when the sun sets on Valhalla.*
 
-# Patrick Tompkins
+# Patrick Tompkins (PeasantForHire)
 
 Patrick is the Marketing Manager for TraderPlan. Holding a degree in Business Administration with over 10 years of writing and management experience, he brings a pragmatic approach to the team and his trademark sense of humor to his writing. 
 
 Having been involved in cryptocurrency since 2014, only recently has Patrick turn his focus to the developmental side of the industry. He’s the man behind TraderPlan’s social media and official videos as well as most of the written content.
 
-# Theodor Borgman (Oxxygen)
+# Theodor Borgman (Oxxygen.io)
 
 Theodor is a Development Operations team member. He brings 3 years of experience as an IT Administrator and 7 years as an IT Tech to the TraderPlan team. If a process can be automated, he can do it. His most recent project was automating business critical customs systems for a global freight forwarding company.
 
 He holds a degree in Systems Integration. Problems are like an itch that needs to be scratched, he doesn’t like them. Which makes him the perfect addition to the Dev Ops team. 
 
-# Daniel Suh
+# Daniel Suh (Danni-EcC-)
 
 Daniel is a Development Operations team member. He holds a degree in Finance and got heavily involved in cryptocurrency in 2013 and hasn’t looked back since. An avid gamer, solving puzzles comes with the territory of being on the Dev Ops team. 
 
 Studying under Travis in his Dojo Training Program, Daniel quickly took to cryptocurrency trading and autonomous training. Combining his finance education with the strategies he learned, he’s quickly become a source of knowledge for other to turn to when they need guidance.
 
-# Dana Wolfe
+# Dana Wolfe (Dana C Wolfe (dcwbtc) -EcC-)
 
 Dana is a Development Operations team member. A relative newcomer to cryptocurrency, it hasn’t slow him down one bit. After years of building his own computers and collecting endless knowledge about tech, his interests switch to crypto and mining.
 
