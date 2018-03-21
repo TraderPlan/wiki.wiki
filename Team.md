@@ -18,7 +18,7 @@ In his free time, when he isn’t keeping this TraderPlan crew well-organized an
 
 # Christopher Tso (ChrisTso)
 
-Christopher Tso is the Vice President of Engineering for TraderPlan. Born in Hong Kong but having spent most of his life in Australia, Chris is a man of systems. Which makes him a perfect fit for our team. He holds a degree in Commerce and is a Chartered Accountant in Australia. 
+Christopher Tso is the Vice President of Engineering for TraderPlan. Born in Hong Kong but having spent most of his life in Australia, Chris is a man of systems, which makes him a perfect fit for our team. He holds a degree in Commerce and is a Chartered Accountant in Australia. 
 
 Getting his start at Vodafone Australia, Chris quickly rose through the company. He started as a Treasury Analyst and in a few short years found himself as a Planning Manager and Finance Consultant, managing company-wide cash flow and building systems to automate numerous business processes.
 
@@ -50,6 +50,6 @@ Studying under Travis in his Dojo Training Program, Daniel quickly took to crypt
 
 # Dana Wolfe (Dana C Wolfe (dcwbtc) -EcC-)
 
-Dana is a Development Operations team member. A relative newcomer to cryptocurrency, it hasn’t slow him down one bit. After years of building his own computers and collecting endless knowledge about tech, his interests switch to crypto and mining.
+Dana is a Development Operations team member. A relative newcomer to cryptocurrency, it hasn’t slowed him down one bit. After years of building his own computers and collecting endless knowledge about tech, his interests switch to crypto and mining.
 
 In a short amount of time, Dana has built an encyclopedia of knowledge when it comes to trading practices and automated trading. As a student in Sensei’s Dojo, he quickly became successful with the many strategies taught. Now he is one of the most interactive members of the team, offering his knowledge to any user who needs it.
