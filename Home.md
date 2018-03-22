@@ -14,13 +14,13 @@ If you want to change how the sidebar is displayed on GitHub, edit the [_sidebar
 
 ## What Is TraderPlan?
 
-TraderPlan is an integration of Business Intelligence, Market Intelligence, and Technical Automation. Developed with ease of use, trading adaptability, and accessibility in mind, TraderPlan is a powerful extension to automate your trading plan.
+TraderPlan is an autonomous trading platform. It integrates Business Intelligence, Market Intelligence, and Technical Automation. Developed with ease of use, trading adaptability, and accessibility in mind. TraderPlan is a powerful extension to automate your trading plan.
 
 The [[team]] behind TraderPlan are globally distributed, spanning the U.S., Sweden, Australia, and other countries.
 
 ## TraderPlan Functions
 
-TraderPlan is a Discord Bot that connects to your exchange account, helps you automate your portfolio.
+TraderPlan is a Discord-based Bot that connects to your exchange account and helps you automate your portfolio.
 
 *  Multi-exchange support
 *  Wallet and profit reports
@@ -30,6 +30,16 @@ TraderPlan is a Discord Bot that connects to your exchange account, helps you au
 ## How it Works
 
 As TraderPlan is a Discord based all the commands are entered through the chat in your personal automation channel on your chosen Discord server. Each command has a prefix [pre], to talk with the bot. By default this prefix is !, but this can be changed by the server admin to ensure the commands will not interfere with other bots running on the Discord server. All the buys, sell, strategy adjustments and balances can be viewed through Discord, which makes this easy to see what it happening in real-time. As Discord can be installed on mobile phones you do not need to be be by a computer to modify your strategies or check up on your current trades.
+
+## Social Media
+
+| Website    | URL                                                      |
+| ---------- | -------------------------------------------------------- |
+| Twitter    | https://twitter.com/TraderPlan_io                        |
+| Youtube    | https://www.youtube.com/channel/UCVnaFq6sSYpwcniqBTPbBbQ |
+| Facebook   | https://www.facebook.com/TraderPlan-112333866133501/     |
+| Instagram  | https://www.instagram.com/traderplanofficial/            |
+| Telegram   | https://t.me/traderplanofficial                          |
 
 ## Exchanges
 
