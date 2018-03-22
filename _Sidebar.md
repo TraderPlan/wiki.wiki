@@ -25,5 +25,6 @@
 
 **Misc**
 - [[Team]]
+- [[Canary Warrant]]
 - [[Glossary]]
 - [[FAQ]]
