@@ -34,7 +34,7 @@ Self-taught in software engineering, he’s turned a hobby into an expertise. Ch
 
 Patrick is the Marketing Manager for TraderPlan. Holding a degree in Business Administration with over 10 years of writing and management experience, he brings a pragmatic approach to the team and his trademark sense of humor to his writing. 
 
-Having been involved in cryptocurrency since 2014, only recently has Patrick turn his focus to the developmental side of the industry. He’s the man behind TraderPlan’s social media and official videos as well as most of the written content.
+Having been involved in cryptocurrency since 2014, only recently has Patrick turned his focus to the developmental side of the industry. He’s the man behind TraderPlan’s social media and official videos as well as most of the written content.
 
 # Theodor Borgman (Oxxygen.io)
 
