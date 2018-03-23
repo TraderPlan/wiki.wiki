@@ -11,9 +11,9 @@ Once inside your private automation room, it will prompt you to enter your excha
 Example `!credentials bittrex ef7a2e0fedcc4581a85359d000692904 d12b9c4a0d994ce7aa776fd178988939`
 
 
-You can now start setting up your strategy's
+You can now start setting up your strategies.
 
-don't forget to type !start or !resume to once you are done setting everything up, to start your automation.
+Don't forget to type !start or !resume once you are done setting everything up, to start your automation.
 
 # How to Get Exchange API Keys 
 
