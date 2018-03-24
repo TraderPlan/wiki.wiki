@@ -25,6 +25,7 @@
 
 **Misc**
 - [[Team]]
+- [[Roadmap]]
 - [[Canary Warrant]]
 - [[Glossary]]
 - [[FAQ]]
