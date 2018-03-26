@@ -90,7 +90,7 @@ Aliases:
 
 Description:
 
-This command allows the user to start TraderPlan or resume from TraderPlan from a paused state.
+This command allows the user to start TraderPlan, or resume TraderPlan from a paused state.
 
 Usage:
 
