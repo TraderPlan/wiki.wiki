@@ -36,7 +36,7 @@ Mandeep is a Senior Software Engineer for TraderPlan. He holds a degree in Infor
 
 A gamer and a father, Mandeep has a bit of a competitive side. Something that makes him a perfect fit here at TraderPlan. When he’s not solving complex problems in computer code, he’s teaching his children how to race video game cars. They grow up too fast.
 
-# Brian Duggan
+# Brian Duggan (brian)
 
 Brian is a Junior Software Engineer for TraderPlan. A self-taught software developer, he brings with him over 3 years of full-time engineering experience. Currently working on Full-Stack Web Development in the US.
 
