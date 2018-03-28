@@ -36,6 +36,12 @@ Mandeep is a Senior Software Engineer for TraderPlan. He holds a degree in Infor
 
 A gamer and a father, Mandeep has a bit of a competitive side. Something that makes him a perfect fit here at TraderPlan. When he’s not solving complex problems in computer code, he’s teaching his children how to race video game cars. They grow up too fast.
 
+# Brian Duggan
+
+Brian is a Junior Software Engineer for TraderPlan. A self-taught software developer, he brings with him over 3 years of full-time engineering experience. Currently working on Full-Stack Web Development in the US.
+
+An unconventional path lays behind Brian leading up to his addition to the team. Originally a music major in college, his passion kept pulling him towards the digital space. Outside of his work in software engineering, Brian spends his free time creating; woodworking, music, whatever he can get his hands on to make something new.
+
 # Patrick Tompkins (PeasantForHire)
 
 Patrick is the Marketing Manager for TraderPlan. Holding a degree in Business Administration with over 10 years of writing and management experience, he brings a pragmatic approach to the team and his trademark sense of humor to his writing. 
