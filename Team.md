@@ -1,4 +1,6 @@
-# Travis Savo (Sensei Kevlar)**
+*Team Member Name (Discord Username)*
+
+# Travis Savo (Sensei Kevlar)
 
 Travis is the Los Angeles-based founder of TraderPlan. He has over 30 years of financial sector experience and a background in computer science and electrical engineering. On Youtube, known by the name ‘Sensei Kevlar,’ he’s made it his mission to open up his trading Dojo and share with those who want to learn ‘The Way of the Trader.’ Through those experiences, he’s developed his personal, custom blockfolio automation and business intelligence services into a full fledged platform so that everyone can take complete control over their digital currency.
 
@@ -65,5 +67,3 @@ Studying under Travis in his Dojo Training Program, Daniel quickly took to crypt
 Dana is a Development Operations team member. A relative newcomer to cryptocurrency, it hasn’t slowed him down one bit. After years of building his own computers and collecting endless knowledge about tech, his interests switch to crypto and mining.
 
 In a short amount of time, Dana has built an encyclopedia of knowledge when it comes to trading practices and automated trading. As a student in Sensei’s Dojo, he quickly became successful with the many strategies taught. Now he is one of the most interactive members of the team, offering his knowledge to any user who needs it.
-
-** *Team Member Name (Discord Username)*
