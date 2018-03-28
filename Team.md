@@ -66,4 +66,4 @@ Dana is a Development Operations team member. A relative newcomer to cryptocurre
 
 In a short amount of time, Dana has built an encyclopedia of knowledge when it comes to trading practices and automated trading. As a student in Sensei’s Dojo, he quickly became successful with the many strategies taught. Now he is one of the most interactive members of the team, offering his knowledge to any user who needs it.
 
-* *Team Member Name (Discord Username)*
+** *Team Member Name (Discord Username)*
