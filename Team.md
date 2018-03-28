@@ -1,6 +1,6 @@
 # Travis Savo (Sensei Kevlar)
 
-Travis Savo is the Los Angeles-based founder of TraderPlan. He has over 30 years of financial sector experience and a background in computer science and electrical engineering. On Youtube, known by the name ‘Sensei Kevlar,’ he’s made it his mission to open up his trading Dojo and share with those who want to learn ‘The Way of the Trader.’ Through those experiences, he’s developed his personal, custom blockfolio automation and business intelligence services into a full fledged platform so that everyone can take complete control over their digital currency.
+Travis is the Los Angeles-based founder of TraderPlan. He has over 30 years of financial sector experience and a background in computer science and electrical engineering. On Youtube, known by the name ‘Sensei Kevlar,’ he’s made it his mission to open up his trading Dojo and share with those who want to learn ‘The Way of the Trader.’ Through those experiences, he’s developed his personal, custom blockfolio automation and business intelligence services into a full fledged platform so that everyone can take complete control over their digital currency.
 
 It’s clear that cryptocurrency stands at a crossroads and Travis hopes to contribute to the industry finding it’s way forward. One aspect of this is automating a good trading plan. It’s a way for savvy businesses to make money overnight without lifting a finger. Designing it for ease of use and adaptability, TraderPlan is poised to be a vital tool for blockfolio success. It boasts multi-exchange support, wallet and profit reports, and three position planning based strategies.
 
@@ -10,15 +10,19 @@ Travis is a lifelong acolyte of technology. He is a proponent of creating soluti
 
 # Robert Rucker (Stile)
 
-Robert Rucker is the General Administrator for TraderPlan. As an Army Combat Veteran and holding a degree in Electronics Technologies, Robert is the man who keeps the whole TraderPlan machine moving forward. Robert brings with him over 20 years of relevant experience and over 12 years as a Project Manager.
+Robert is the General Administrator for TraderPlan. As an Army Combat Veteran and holding a degree in Electronics Technologies, Robert is the man who keeps the whole TraderPlan machine moving forward. Robert brings with him over 20 years of relevant experience and over 12 years as a Project Manager.
 
 A decorated list of experiences fill his resume. He spent a number of years repairing flight guidance systems in combat aircraft. Robert managed multi-million dollar projects, often writing the contracts, and managing hundreds of employees hired to complete them. Additionally, he spent over three years doing Quality Assurance, creating policy improvements and leaning out processes, making them more efficient and cost-effective.
 
 In his free time, when he isn’t keeping this TraderPlan crew well-organized and on task, he works as a volunteer firefighter. In the fast paced, ever changing industry of cryptocurrency,  Robert is the man who is uniquely qualified to be our General Administrator.
 
+# Casey Watkins (CaseyWatkins)
+
+*The Great Beard will give his Bio when the sun sets on Valhalla.*
+
 # Christopher Tso (ChrisTso)
 
-Christopher Tso is the Vice President of Engineering for TraderPlan. Born in Hong Kong but having spent most of his life in Australia, Chris is a man of systems, which makes him a perfect fit for our team. He holds a degree in Commerce and is a Chartered Accountant in Australia. 
+Christopher is the Vice President of Engineering for TraderPlan. Born in Hong Kong but having spent most of his life in Australia, Chris is a man of systems, which makes him a perfect fit for our team. He holds a degree in Commerce and is a Chartered Accountant in Australia. 
 
 Getting his start at Vodafone Australia, Chris quickly rose through the company. He started as a Treasury Analyst and in a few short years found himself as a Planning Manager and Finance Consultant, managing company-wide cash flow and building systems to automate numerous business processes.
 
@@ -26,9 +30,11 @@ Entrepreneurship was never far from his mind as he continually seeks out opportu
 
 Self-taught in software engineering, he’s turned a hobby into an expertise. Chris’ collective experiences, and his drive to push himself and those around him forward, makes him an irreplaceable part of the team.
 
-# Casey Watkins (CaseyWatkins)
+#Mandeep Sekhon 
 
-*The Great Beard will give his Bio when the sun sets on Valhalla.*
+Mandeep is a Senior Software Engineer for TraderPlan. He holds a degree in Information Technology and brings over 10 years of professional Software Development to the TraderPlan platform. Additionally, Mandeep is a Certified Scrum Master as well as a Microsoft Certified Web Developer.
+
+A gamer and a father, Mandeep has a bit of a competitive side. Something that makes him a perfect fit here at TraderPlan. When he’s not solving complex problems in computer code, he’s teaching his children how to race video game cars. 
 
 # Patrick Tompkins (PeasantForHire)
 
