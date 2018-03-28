@@ -30,7 +30,7 @@ Entrepreneurship was never far from his mind as he continually seeks out opportu
 
 Self-taught in software engineering, he’s turned a hobby into an expertise. Chris’ collective experiences, and his drive to push himself and those around him forward, makes him an irreplaceable part of the team.
 
-#Mandeep Sekhon 
+# Mandeep Sekhon 
 
 Mandeep is a Senior Software Engineer for TraderPlan. He holds a degree in Information Technology and brings over 10 years of professional Software Development to the TraderPlan platform. Additionally, Mandeep is a Certified Scrum Master as well as a Microsoft Certified Web Developer.
 
