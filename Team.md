@@ -20,7 +20,13 @@ In his free time, when he isn’t keeping this TraderPlan crew well-organized an
 
 # Casey Watkins (CaseyWatkins)
 
-*The Great Beard will give his Bio when the sun sets on Valhalla.*
+Casey is the Development Operations Manager for TraderPlan. His path through life and cryptocurrency is as unique as the legendary beard he sports. If you’ve seen his livestreams, you know. One day Valhalla will call that beard home.
+
+Having been involved in cryptocurrency since 2013, Casey has had a long, winding road through the digital space. Innovation is the polite word for failure, and he had his fair share. From mining farms to day trading, Casey searched through this brand new industry, experimenting along the way, looking for his niche.
+
+Four years later, he found it in the form of helping others. Troubleshooting code and optimizing processes. Currently, Casey is managing over a hundred Masternodes for investors across dozens of currencies. He started small, but his transparency and character have continued to attract more and more to his services. 
+
+Being the DevOps Manager for an emerging company like TraderPlan isn’t an easy task. But Casey brings with him expertise in a plethora of areas. PPC Marketing, PHP, HTML, SEO, Kubernetes, WordPress, Java, MongoDB, Spring, Gitlab, and the list goes on. For him, curiosity is an itch that he is compelled to scratch. Which means only good things for TraderPlan’s users.
 
 # Christopher Tso (ChrisTso)
 
