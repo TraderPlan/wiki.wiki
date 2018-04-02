@@ -25,6 +25,7 @@
 
 **Misc**
 - [[Team]]
+- [[White Paper]]
 - [[Roadmap]]
 - [[Canary Warrant]]
 - [[Glossary]]
