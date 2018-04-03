@@ -26,7 +26,7 @@
 **Misc**
 - [[Team]]
 - [[White Paper|https://github.com/TraderPlan/wiki/raw/assets/Official_TraderPlan_White_Paper.pdf]]
-- [[Roadmap]]
+- [[Roadmap|https://github.com/TraderPlan/wiki/raw/assets/TraderPlan%20Official%20Roadmap.png]]
 - [[Canary Warrant]]
 - [[Glossary]]
 - [[FAQ]]
