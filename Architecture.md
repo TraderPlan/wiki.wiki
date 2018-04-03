@@ -29,4 +29,4 @@ When a new version of the microservice is started successfully, it will incremen
 
 # Deployment Pipeline
 
-TraderPlan's source code is hosted on GitLab with a continuous delivery pipeline where deployments frequently occur in QA, Staging and Production environments.
+TraderPlan's source code is hosted on GitLab with a continuous delivery pipeline where deployments frequently occur in Canary, Development, QA, Staging and Production environments.
