@@ -25,7 +25,7 @@ We use a 96 CPU GKE (Google Kubernetes Engine) cluster across three regions runn
 
 Each microservice is triple redundant, and load is automatically shared between them. If one of the services fail, the other two will take the workload, and a new service is started so that the cluster maintains triple redundancy at all times.
 
-When a new version of the microservice is started successfully, it will increment the version number in MongoDB. The old version of the microservice detect the new version, and shutdowns as soon as the new version is ready to takeover. This occurs with no noticeable interruption to the user experience.
+When a new version of the microservice is started successfully, it will increment the version number in MongoDB. The old version of the microservice detects the new version, and shutdowns as soon as the new version is ready to takeover. This occurs with no noticeable interruption to the user experience.
 
 # Deployment Pipeline
 
