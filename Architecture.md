@@ -6,7 +6,7 @@ The architecture can be described in tiers:
 
 We use Discord to provide a command-driven UI. Originally designed for gamers, it has quickly become a home for cryptocurrency investors world-wide. Discord provides a simple, secure, flexible and fast platform for communication between TraderPlan servers and users. We use the [Javacord](https://github.com/BtoBastian/Javacord) library for controlling the bot on Discord.
 
-We use Angular and Meteor to provide a real-time interactive web interface where data is displayed and entered. Additionally, we utilize D3, Bootstrap, and other HTML5/Javascript frameworks that are responsible for lay out and graphics.
+We use Angular and Meteor to provide a real-time interactive web interface where data is displayed and entered. Additionally, we utilize D3, Bootstrap, and other HTML5/Javascript frameworks that are responsible for layout and graphics.
 
 Angular is a mature open-source web framework maintained by Google and the community. It closely aligns with our modular enterprise architecture and best-practice development principles. It's an ideal framework for building
 modular enterprise applications that require intensive two-way data processing.
