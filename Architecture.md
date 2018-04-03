@@ -1,4 +1,4 @@
-TraderPlan under the hood is a distributed multi-tiered enterprise application primarily written in Java. We have an agile development environment where we bugfixes and features every two-weeks or less. The codebase follows object-oriented design and test-driven development principles. This allows us to provide a highly adaptable and robust solution that supports numerous complex use-cases.
+TraderPlan under the hood is a distributed multi-tiered enterprise application primarily written in Java. We have an agile development environment where we release bugfixes and features every two-weeks or less. The codebase follows object-oriented design and test-driven development principles. This allows us to provide a highly adaptable and robust solution that supports numerous complex use-cases.
 
 The architecture can be described in tiers:
 
