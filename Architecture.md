@@ -21,8 +21,12 @@ We use the [Spring](https://spring.io/) framework to implement microservice arch
 
 # Cloud Hosting & Architecture
 
-We use a 96 CPU GKE (Google Kubernetes Engine) cluster across three regions running 10+ micro-services. One of the services is our MongoDB cluster.
+We use a 96 CPU GKE (Google Kubernetes Engine) cluster across three regions running 10+ microservices. One of the services is our MongoDB cluster.
 
-Each micro-service is triple redundant and capable of auto load sharing.
+Each microservice is triple redundant, and load is automatically shared between them. If one of the services fail, the other two will take the workload, and a new service is started so that the cluster maintains triple redundancy at all times.
 
-Source code is hosted on GitLab with a continuous delivery pipeline where production deployments frequently occur.
+When a new version of the microservice is started successfully, it will increment the version number in MongoDB. The old version of the microservice detect the new version, and shutdowns as soon as the new version is ready to takeover. This occurs with no noticeable interruption to the user experience.
+
+# Deployment Pipeline
+
+TraderPlan's source code is hosted on GitLab with a continuous delivery pipeline where deployments frequently occur in QA, Staging and Production environments.
