@@ -110,11 +110,11 @@ This will set your base allocation equal to your wallet balance, but only initia
 
 **2-Maximum Allocation**
 
-Assuming a ZEC-BTC pair, then this is the amount of base (ZEC) measured in counter (BTC) that you will have allocated when the *Current Target %* is *100%*. You can set this to budget how much BTC you are willing to invest. The lower the market price, the more you will invest, up to your *Maximum Allocation*. 
+Assuming a ZEC-BTC pair, then this is the amount of base (ZEC) measured in counter (BTC) that you will have allocated when the *Current Target %* is *100%*.
 
 _Command Example: 2 0.5_
 
-_For a ZEC-BTC pair, the above entry will set 0.5 as the maximum counter allocation amount which TraderPlan will trade with from your portfolio._
+_For a ZEC-BTC pair, the above entry will set 0.5 as the maximum BTC (counter) value that you will hold. However, if the price in BTC continues dropping, then your base allocation percentage will also drop. As a result, TraderPlan will buy more ZEC so that the value in your portfolio is maintained at 0.5 BTC. This may cause you to spend more than 0.5 BTC if you do not have `7-Total Spend` enabled.
 
 **3-Active**
 
