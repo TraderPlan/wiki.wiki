@@ -2,7 +2,7 @@
 
 The straddle strategy is primarily used for risk management, where you set the amount of your portfolio that will be invested in a given market (i.e. currency pair), with the amount varying based on where the market price is within a given price range (`Lower Target Price` and `Upper Target Price`).
 
-Let's use the market ZEC-BTC as an example. If the market price of ZEC-BTC increases towards the upper range, then the percentage that will be invested will decrease. Assuming no scaling is applied, when the price is at the middle of the range, then you will invest only 50% of your maximum allocation of your portfolio. If the price increases to the point that it's equal to your upper target price, then you'll invest 0%, which means you'll sell all of your ZEC (your base ) into BTC (your counter).
+Let's use the market ZEC-BTC as an example (assume no scaling is applied). If the market price of ZEC-BTC increases towards the upper range (e.g. the upper 10%), then the bot will sell until the BTC value of ZEC that you hold is 10% of your max allocation. 
 
 This strategy also has a secondary purpose, which is to profit from short-term price fluctuations. Let's say you set a `Pivot Margin` of *10%*, If the price decreases to a level that results in a 10% difference between the `Base Allocation %` and the `Current Target %`, then you'll be in `Allocation Mode`, which means you will buy enough ZEC so that you go into `Neutral Mode`, where there is no longer a difference between the two percentages. Conversely, when the price increases so that your `Base Allocation %` is 10% higher than your `Current Target %`, you'll sell an amount ZEC so that you are back to neutral (or zero difference).
 
@@ -92,13 +92,21 @@ _The example shows a user opening their BTC/USDT straddle for editing._
 
 **1-Base Allocation**
 
-Assuming a ZEC-BTC pair, this is the amount of ZEC that the strategy will use for its calculations. The starting value is your base wallet balance, and you can override the value. Also, if there are deposits and withdrawals in your base wallet, they won't affect the *base allocation*. The *base allocation* will remain the same unless a buy or a sell is triggered by the straddle strategy.
+Assuming a ZEC-BTC pair, this is the balance of ZEC that the strategy will see in your wallet.
+
+*Command Example: 1 disable*
+
+The above entry will set the base allocation to always equal your wallet balance. If you manually buy ZEC, it will increase the base allocation and may put the strategy into distribution mode. This means the bot may sell a portion of your ZEC so that the straddle is returns to neutral mode.
+
+*Command Example: 1 2*
+
+For a ZEC-BTC pair, the above entry will set your base allocation to 2 ZEC, as if you started with a wallet balance of 2 ZEC. If there are deposits and withdrawals in your base wallet that are done manually or by another strategy (e.g. a pivot), it will not affect the *base allocation*. The *base allocation* will remain the same unless a buy or a sell is triggered by the straddle strategy.
 
 This prevents the situation where a manual withdrawal from your base wallet will immediately make your strategy go into allocation mode and start buying. 
 
-_Command Example: 1 2_
+*Command Example: 1 enable*
 
-_For a ZEC-BTC pair, the above entry will set 2 ZEC as the maximum amount TraderPlan will trade with from your exchange wallet._ 
+This will set your base allocation equal to your wallet balance, but only initially. It's effectively the same as the previous command where you enter `1 <balance>` except in this case, the balance will be your wallet balance. This saves you having to copy and paste the wallet balance.
 
 **2-Maximum Allocation**
 
