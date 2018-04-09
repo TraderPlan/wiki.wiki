@@ -154,13 +154,41 @@ For a more detailed explanation of how scaling works, see [[Straddle Scaling]].
 
 **7-Total Spent**
 
+This provides an additional restriction on when the bot is allowed to buy. This is not the same as Max Allocation. Max Allocation looks at the BTC value that you're **currently holding**. Total Spent looks at the BTC that you **already paid** for.
+
+For example, let's assume that you've enabled Total Spent, and the editor shows the values below:
+```
+Max Allocation = 0.01127
+Total Spent = 0.0135
+```
+
+Now, because Total Spent is more than the Max Allocation of 0.01127 BTC, the bot will not buy even if it's in allocation mode.
+
+The editor will show (SPEND CHOKED) in the Current Mode. This tells you the strategy has been prevented from buying any more coins, so that you avoid spending more BTC than your max allocation. If the price rises such that your Max Allocation increases to more than your Total Spent, then the bot will be allowed again to sell if it's in distribution mode.
+
+*Command Example: 7 enable*
+
+This will enable Total Spend control, which means if the total amount of counter that you spent exceeds your Max Allocation, then the strategy will not buy even if it is in allocation mode.
+
+*Command Example 7 disable*
+
+This will disable Total Spend control, which means that there's no limit on how much counter that the bot can spend.
+
+*Command Example: 7*
+
+This will reset Total Spent to equal your baseAllocation multiplied by the current average price.
+
+*Command Example: 7 0.0135*
+
+This will set your Total Spent to `0.0135`.
+
 **8-Lowest Target Price**
 
 This is used to calculate the `Current Target %`. The midpoint of your lower and upper price will result in a `Current Target %` of `50%` when no scaling is applied.
 
 If the market price is less than or equal to your *Lowest Target Price*, then the strategy will buy 100% of your allocation unless you have choke turned on.
 
-_Command Example: 7 500_
+_Command Example: 8 500_
 
 _For a USDT-BTC market, the above entry will set the lowest target price in your straddle range at 500 USDT._
 
@@ -168,7 +196,7 @@ _For a USDT-BTC market, the above entry will set the lowest target price in your
 
 You can set your straddle to not initiate a buy at a set target percentage of your allocation.
 
-_Command Example: 8 90_
+_Command Example: 9 90_
 
 _The above entry will set TraderPlan to not buy when the Current Target is 90% or above._
 
@@ -176,7 +204,7 @@ _The above entry will set TraderPlan to not buy when the Current Target is 90% o
 
 This option toggles trailing buys on and off.
 
-_Command Example: 9_
+_Command Example: 10_
 
 _The above entry will toggle Trail Stop Mode_
 
@@ -184,7 +212,7 @@ _The above entry will toggle Trail Stop Mode_
 
 If Trail Stop Mode is toggled on, this will allow the bot to follow momentum of the market beyond the specified pivot margin %.
 
-_Example: 10 0.1_
+_Example: 11 0.1_
 
 _The above entry will initiate a 0.1% market price trail, which will continue to follow the market price down. TraderPlan will initiate a buy after a 0.1% increase in market price._
 
@@ -192,7 +220,7 @@ _The above entry will initiate a 0.1% market price trail, which will continue to
 
 This toggles the buy mode to LIMIT/MARKET (applies to exchanges that have these options).
 
-_Example: 11 LIMIT_
+_Example: 12 LIMIT_
 
 _The above entry sets the buying order mode to limit._
 
@@ -200,7 +228,7 @@ _The above entry sets the buying order mode to limit._
 
 This toggles the buy order type to MAKER/TAKER (MAKER will create the lowest bid, TAKER fills from the current lowest bid).
 
-_Example: 12 MAKER_
+_Example: 13 MAKER_
 
 _The above entry sets Maker/Taker Mode to Maker._
 
@@ -208,7 +236,7 @@ _The above entry sets Maker/Taker Mode to Maker._
 
 This is what you want your straddle to have as the highest market price in your straddle range.
 
-_Example: 13 2500_
+_Example: 14 2500_
 
 _For a USDT market, the above entry will set the lower price in your straddle range at 2500 USDT._
 
@@ -216,7 +244,7 @@ _For a USDT market, the above entry will set the lower price in your straddle ra
 
 You can set your straddle to not initiate a sell at a set target percentage of your allocation.
 
-_Example: 14 10_
+_Example: 15 10_
 
 _The above entry will set TraderPlan to not sell when the Current Target is 10% or below._
 
@@ -224,14 +252,14 @@ _The above entry will set TraderPlan to not sell when the Current Target is 10% 
  
 This toggles trailing sells on and off.
 
-Example: 15
+Example: 16
 _The above entry will toggle Trail Stop Mode_
 
 **17-Trail Stop % (Distribution)**
 
 If Trail Stop Mode is toggled on, this will allow the bot to follow momentum of the market beyond the specified pivot margin %.
 
-_Example: 16 0.1_
+_Example: 17 0.1_
 
 _The above entry will initiate a 0.1% market price trail, which will continue to follow the market price up. TraderPlan will initiate a sell after a 0.1% increase in market price._
 
@@ -239,7 +267,7 @@ _The above entry will initiate a 0.1% market price trail, which will continue to
 
 This toggles the sell mode to LIMIT/MARKET (applies to exchanges that have these options).
 
-_Example: 17 LIMIT_
+_Example: 18 LIMIT_
 
 _The above entry sets the selling order mode to limit._
 
@@ -247,7 +275,7 @@ _The above entry sets the selling order mode to limit._
 
 This toggles the buy order type to MAKER/TAKER (MAKER will create the lowest bid, TAKER fills from the current lowest bid).
 
-_Example: 18 MAKER_
+_Example: 19 MAKER_
 
 _The above entry sets Maker/Taker Mode to Maker._
 
