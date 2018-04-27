@@ -38,7 +38,7 @@ The scaled function for the target percent ("scaledTarget") is calculated as fol
 ```
 let scale; // (->0, 2,3,4) = (none, mild, medium, aggressive)
 let linearTarget = (upperPrice - currentPrice) / (upperPrice - lowerPrice); // between 0% and 100%
-scaledTarget = sinh(scaleFactor * linearTarget) / sin(scaleFactor);
+scaledTarget = sinh(scaleFactor * linearTarget) / sinh(scaleFactor);
 ```
 
 You can simulate the scaled target function in [Google Sheets](https://docs.google.com/spreadsheets/d/1vxamU7In7KKsJoeIiOtiBW30iAIxtnTlinL8cfWjPmo/edit#gid=552165219).
