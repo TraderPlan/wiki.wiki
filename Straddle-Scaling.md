@@ -32,7 +32,7 @@ If you don't know whether the price will drop that low, then you will be more pr
 
 The scaled function for the target percent ("scaledTarget") is calculated as follows:
 ```
-let scale; // (->0, 2,3,4) = (none, mild, medium, aggressive)
+let scaleFactor; // (->0, 2,3,4) = (none, mild, medium, aggressive)
 let linearTarget = (upperPrice - currentPrice) / (upperPrice - lowerPrice); // between 0% and 100%
 scaledTarget = sinh(scaleFactor * linearTarget) / sinh(scaleFactor);
 ```
