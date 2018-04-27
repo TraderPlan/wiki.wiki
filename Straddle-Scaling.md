@@ -24,13 +24,9 @@ If you don't know whether the price will drop that low, then you will be more pr
 | 13%           |       $18,000 | 50%           |
 | 4%            |       $21,500 | 25%           |
 
-***Without Scaling (Linear)***
+***Graph of Mathematical Models***
 
-![linear](https://gitlab.com/TraderPlan/TraderPlan/uploads/38af27a2e09e2e36fd6623f241d3d7ce/linear.png)
-
-***With Aggressive Scaling***
-
-![scaled](https://gitlab.com/TraderPlan/TraderPlan/uploads/b5178ff4a54f5460f2b84baf25766005/scaled.png)
+![](https://github.com/TraderPlan/wiki/blob/master/TraderPlanStraddleScale.jpeg)
 
 # Mathematical Model
 
