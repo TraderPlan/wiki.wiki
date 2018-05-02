@@ -200,7 +200,15 @@ _Command Example: 9 90_
 
 _The above entry will set TraderPlan to not buy when the Current Target is 90% or above._
 
-**10-Trail Stop Mode (Allocation)** 
+**10-Maximum Buy price**
+
+This option sets the maximum buy price. The straddle will never buy above this price.
+
+Example: 6 8000
+
+For a USDT/BTC market, the above entry sets the maximum buy price of BTC at 8000 USDT
+
+**11-Trail Stop Mode (Allocation)** 
 
 This option toggles trailing buys on and off.
 
@@ -208,77 +216,84 @@ _Command Example: 10_
 
 _The above entry will toggle Trail Stop Mode_
 
-**11-Trail Stop % (Allocation)**
+**12-Trail Stop % (Allocation)**
 
 If Trail Stop Mode is toggled on, this will allow the bot to follow momentum of the market beyond the specified pivot margin %.
 
-_Example: 11 0.1_
+_Example: 12 0.1_
 
 _The above entry will initiate a 0.1% market price trail, which will continue to follow the market price down. TraderPlan will initiate a buy after a 0.1% increase in market price._
 
-**12-Buying Order Mode**
+**13-Buying Order Mode**
 
 This toggles the buy mode to LIMIT/MARKET (applies to exchanges that have these options).
 
-_Example: 12 LIMIT_
+_Example: 13 LIMIT_
 
 _The above entry sets the buying order mode to limit._
 
-**13-Maker Taker Mode (Allocation)**
+**14-Maker Taker Mode (Allocation)**
 
 This toggles the buy order type to MAKER/TAKER (MAKER will create the lowest bid, TAKER fills from the current lowest bid).
 
-_Example: 13 MAKER_
+_Example: 14 MAKER_
 
 _The above entry sets Maker/Taker Mode to Maker._
 
-**14-Highest Target Price (0%)**
+**15-Highest Target Price (0%)**
 
 This is what you want your straddle to have as the highest market price in your straddle range.
 
-_Example: 14 2500_
+_Example: 15 2500_
 
 _For a USDT market, the above entry will set the lower price in your straddle range at 2500 USDT._
 
-**15-Distribution Choke %**
+**16-Distribution Choke %**
 
 You can set your straddle to not initiate a sell at a set target percentage of your allocation.
 
-_Example: 15 10_
+_Example: 16 10_
 
 _The above entry will set TraderPlan to not sell when the Current Target is 10% or below._
 
-**16-Trail Stop Mode (Distribution)**
+**17 Minimum Sell Price**
+
+This option sets the minimum sell price. The straddle will never sell below this price.
+
+Example: 16 10000
+
+For a USDT/BTC market, the above entry sets the maximum sell price of BTC at 10000 USDT
+
+**18-Trail Stop Mode (Distribution)**
  
 This toggles trailing sells on and off.
 
-Example: 16
+Example: 18
 _The above entry will toggle Trail Stop Mode_
 
-**17-Trail Stop % (Distribution)**
+**19-Trail Stop % (Distribution)**
 
 If Trail Stop Mode is toggled on, this will allow the bot to follow momentum of the market beyond the specified pivot margin %.
 
-_Example: 17 0.1_
+_Example: 19 0.1_
 
 _The above entry will initiate a 0.1% market price trail, which will continue to follow the market price up. TraderPlan will initiate a sell after a 0.1% increase in market price._
 
-**18-Selling Order Mode (Distribution)** 
+**20-Selling Order Mode (Distribution)** 
 
 This toggles the sell mode to LIMIT/MARKET (applies to exchanges that have these options).
 
-_Example: 18 LIMIT_
+_Example: 20 LIMIT_
 
 _The above entry sets the selling order mode to limit._
 
-**19-Maker Taker Mode (Distribution)**
+**21-Maker Taker Mode (Distribution)**
 
 This toggles the buy order type to MAKER/TAKER (MAKER will create the lowest bid, TAKER fills from the current lowest bid).
 
-_Example: 19 MAKER_
+_Example: 21 MAKER_
 
 _The above entry sets Maker/Taker Mode to Maker._
-
 
 ## Example
 
