@@ -1,5 +1,7 @@
 # How Trailing Stops Work in TraderPlan
 
+## How the Order Price is Calculated
+
 **Example 1 (current market price is above your original price in your trail)**
 
 ```
@@ -15,3 +17,16 @@ Original Price: USD 617.02
 Best Price: USD 590.00
 Opening a ASK limit order for on ETH ... @ 617.02 USD
 ```
+
+## What the Trailing Stop Messages Mean
+
+In this example, we've set the trailing stop at 5% of the price.
+
+```
+Opening a trailing stop ASK order for 0.01000000 LTC @ 137.5 USDT which is 1.37500000 USDT and trailing by 6.875 USDT.
+ASK Trailing stop for 0.01000000 of LTC/USDT moved on Bittrex. Was 123.75, is now 131.31250001. Best price is presently: 137.50000000
+```
+
+Since the price is 137.5 USDT, the `trailing by` amount is 137.5 * 5% = 6.875 USDT.
+
+Whenever a trailing stop order is activated, the `Was` amount is calculated as `bestPrice - 2 * trailingBy = 137.5 - 2 * 6.875 = 123.75`. This represents the previous trailingBy amount. When it's first activated (i.e. no previous trailing stop order existed), this amount will be meangingless.
