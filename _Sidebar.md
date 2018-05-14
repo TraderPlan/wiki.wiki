@@ -31,3 +31,4 @@
 - [[Canary Warrant]]
 - [[Glossary]]
 - [[FAQ]]
+- [[Concepts]]
