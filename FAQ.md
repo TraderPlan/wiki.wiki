@@ -1,3 +1,9 @@
+# Concepts
+
+### How do trailing stops work in TraderPlan?
+
+You can refer to guide on [[Trailing Stops]].
+
 # Troubleshooting
 
 ### My wallet balances is not updating, and none of my strategies are running
