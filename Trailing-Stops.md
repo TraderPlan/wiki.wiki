@@ -29,4 +29,6 @@ ASK Trailing stop for 0.01000000 of LTC/USDT moved on Bittrex. Was 123.75, is no
 
 Since the price is 137.5 USDT, the `trailing by` amount is 137.5 * 5% = 6.875 USDT.
 
-Whenever a trailing stop order is activated, the `Was` amount is calculated as `bestPrice - 2 * trailingBy = 137.5 - 2 * 6.875 = 123.75`. This represents the previous trailingBy amount. When it's first activated (i.e. no previous trailing stop order existed), this amount will be meangingless.
+Whenever a trailing stop order is activated, the `Was` price is calculated as `bestPrice - 2 * trailingBy = 137.5 - 2 * 6.875 = 123.75`. This represents the previous trailingBy amount. When it's first activated (i.e. no previous trailing stop order existed), this amount will be meangingless.
+
+The `is now` price is `bestPrice - trailingBy * 0.9 - 0.00000001 = 137.5 - 6.875 * 0.9 - 0.00000001 = 131.3125`. If we are in allocation mode, we add 0.00000001 instead of subtracting it.
