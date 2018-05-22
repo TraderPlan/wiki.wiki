@@ -67,9 +67,9 @@ This sets the desired position multiplier or amount schedules.  This can be set 
 
 The above entry will schedule the bot to buy 1x your position on the first allocation, 2x your position on the second allocation, and 3.5x your position on the third and all other following allocations.
 
-<nowiki>*</nowiki>*Example for Amount Mode: 7 .001,.002,.003*
+<nowiki>*</nowiki>*Example for Amount Mode: 7 100,200,300*
 
-*The above entry will schedule the bot to buy .001 worth of the coin on the first buy, .002 on the second, and .003 on the third and all other following allocations.*
+*The above entry will schedule the bot to buy 100 coins on the first buy, 200 on the second, and 300 on the third and all other following allocations.*
 
 #### 8 Time Between Buys
 This sets the minimum time required for the bot to open new buy orders (format is T00H00M for hours and minutes).  This setting is optional and is meant to slow down buys in the event of a rapid drop in a coins value.
