@@ -69,7 +69,7 @@ The above entry will schedule the bot to buy 1x your position on the first alloc
 
 <nowiki>*</nowiki>*Example for Amount Mode: 7 100,200,300*
 
-*The above entry will schedule the bot to buy 100 coins on the first buy, 200 on the second, and 300 on the third and all other following allocations.*
+*The above entry will schedule the bot to buy 100 coins on the first buy, 200 coins on the second, and 300 coins on the third and all other following allocations.*
 
 #### 8 Time Between Buys
 This sets the minimum time required for the bot to open new buy orders (format is T00H00M for hours and minutes).  This setting is optional and is meant to slow down buys in the event of a rapid drop in a coins value.
