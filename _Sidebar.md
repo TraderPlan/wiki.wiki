@@ -29,5 +29,6 @@
 - [[White Paper|https://drive.google.com/file/d/1mvkU_WGU6S3RCpRqldzuTWy2_ilxEw1N/view?usp=sharing]]
 - [[Roadmap|https://github.com/TraderPlan/wiki/raw/assets/TraderPlan%20Official%20Roadmap.png]]
 - [[Canary Warrant]]
+- [[Screenshots]]
 - [[Glossary]]
 - [[FAQ]]
