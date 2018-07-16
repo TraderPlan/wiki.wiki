@@ -18,6 +18,8 @@ TraderPlan is an autonomous trading platform. It integrates Business Intelligenc
 
 The [[team]] behind TraderPlan are globally distributed, spanning the U.S., Sweden, Australia, and other countries.
 
+You can see some some of the [[screenshots]].
+
 ## TraderPlan Functions
 
 TraderPlan is a Discord-based Bot that connects to your exchange account and helps you automate your portfolio.
