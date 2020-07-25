@@ -1,7 +1,7 @@
 # How to create a new Discord Server and add TraderPlan
 
 ## 1. Sign up and install Discord
-https://discordapp.com/
+https://discord.com/
 
 ## 2. Open up Discord and Login
 
@@ -12,7 +12,7 @@ https://discordapp.com/
 http://www.traderplan.io/
 
 ## 5. Invite TraderPlan to your community
-click on the "Invite us to your community" or follow the link https://discordapp.com/oauth2/authorize?client_id=401816603412529163&permissions=909634641&scope=bot
+click on the "Invite us to your community" or follow the link https://discord.com/oauth2/authorize?client_id=401816603412529163&permissions=909634641&scope=bot
 
 ## 6. Select your newly created server
 
